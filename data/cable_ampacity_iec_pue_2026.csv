@@ -1,0 +1,11 @@
+material,cross_section_mm2,max_current_open_a,max_current_conduit_a,max_current_insulation_a,rho_20c_ohm_mm2_m,rho_70c_ohm_mm2_m,recommended_breaker_open_a
+copper,1.5,19,15,13,0.0175,0.0225,10
+copper,2.5,25,21,17,0.0175,0.0225,16
+copper,4.0,34,27,23,0.0175,0.0225,25
+copper,6.0,42,34,29,0.0175,0.0225,32
+copper,10.0,58,50,40,0.0175,0.0225,50
+copper,16.0,80,70,56,0.0175,0.0225,63
+aluminum,4.0,26,21,18,0.028,0.036,16
+aluminum,6.0,32,26,22,0.028,0.036,25
+aluminum,10.0,45,38,31,0.028,0.036,32
+aluminum,16.0,65,55,45,0.028,0.036,50
